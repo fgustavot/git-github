@@ -92,3 +92,9 @@ Este projeto é de código aberto e está disponível para fins educacionais.
 ---
 
 **Git não é difícil. Só é literal.**
+
+## Aluno
+   Gustavo Ferreira Tavares
+
+## Curso 
+   Engenharia de Software
